@@ -17,3 +17,4 @@ For(const row of row){
         )
        }
     }
+    // adding few lines of code to check the data in the table
